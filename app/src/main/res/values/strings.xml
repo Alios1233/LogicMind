@@ -1,3 +1,108 @@
 <resources>
     <string name="app_name">LogicMind</string>
+    <string name="sequence_title">Suite logique</string>
+    <string name="sequence_question">Quel nombre complète la suite ?</string>
+    <string name="sequence_hint">2, 4, 8, 16, …</string>
+    <string name="sequence_answer_hint">Ta réponse</string>
+    <string name="sequence_check">Vérifier</string>
+    <string name="sequence_correct">Bonne réponse ! La suite double à chaque étape.</string>
+    <string name="sequence_wrong">Pas tout à fait. Essaie encore.</string>
+    <string name="language_label">Langue</string>
+    <string name="home_title">Entra&#238;ne ton esprit.</string>
+    <string name="home_subtitle">Une petite &#233;nigme chaque jour pour garder l\'esprit vif.</string>
+    <string name="daily_card_eyebrow">D&#201;FI DU JOUR</string>
+    <string name="daily_card_title">Pr&#234;t &#224; r&#233;fl&#233;chir ?</string>
+    <string name="daily_card_description">R&#233;sous l\'&#233;nigme du jour et garde une trace de tes progr&#232;s.</string>
+    <string name="start_challenge">D&#233;couvrir le d&#233;fi</string>
+    <string name="daily_challenge_title">D&#233;fi du jour</string>
+    <string name="todays_riddle">TON &#201;NIGME</string>
+    <string name="answer_hint">&#201;cris ta r&#233;ponse</string>
+    <string name="check_answer">Valider ma r&#233;ponse</string>
+    <string name="challenge_not_completed">Tu n\'as pas encore r&#233;pondu.</string>
+    <string name="challenge_not_completed_archive">Ce d&#233;fi n\'a pas encore &#233;t&#233; r&#233;ussi.</string>
+    <string name="select_challenge_date">Choisir une date</string>
+    <string name="challenge_try_again">Essaie encore : ce n\'est pas la bonne r&#233;ponse.</string>
+    <string name="challenge_solved">Bravo, bonne r&#233;ponse ! Reviens demain pour une nouvelle &#233;nigme.</string>
+    <string name="challenge_failed">R&#233;ponse enregistr&#233;e. Une nouvelle &#233;nigme t\'attend demain.</string>
+    <string name="answer_required">Saisis une r&#233;ponse avant de valider.</string>
+    <string name="correct_answer">Bonne r&#233;ponse !</string>
+    <string name="wrong_answer">Ce n\'est pas la bonne r&#233;ponse. Essaie encore.</string>
+    <string name="view_history">Voir mon historique</string>
+    <string name="history_title">Mon historique</string>
+    <string name="history_subtitle">Tes d&#233;fis quotidiens et tes r&#233;sultats.</string>
+    <string name="history_empty">Aucun d&#233;fi termin&#233; pour le moment. Essaie celui du jour !</string>
+    <string name="history_entry">%1$s\n%2$s\nR&#233;sultat : %3$s</string>
+    <string name="history_solved">R&#233;ussi</string>
+    <string name="history_failed">&#192; retenter demain</string>
+    <string name="reminder_title">Rappel quotidien</string>
+    <string name="reminder_description">Une notification chaque jour &#224; 20 h.</string>
+    <string name="reminder_enabled">Le rappel quotidien est activ&#233;.</string>
+    <string name="reminder_disabled">Le rappel quotidien est d&#233;sactiv&#233;.</string>
+    <string name="reminder_message">Ton &#233;nigme du jour t\'attend. Prends une minute pour la r&#233;soudre !</string>
+    <string name="reminder_channel">Rappel du d&#233;fi du jour</string>
+    <string name="notification_permission_needed">Autorise les notifications pour recevoir le rappel quotidien.</string>
+    <string name="back_home">&#8249; Accueil</string>
+    <string name="back_challenge">&#8249; D&#233;fi du jour</string>
+    <string name="game_card_eyebrow">JEU PRINCIPAL</string>
+    <string name="game_card_title">Puzzle coulissant</string>
+    <string name="game_card_description">Replace les cases dans l\'ordre. Choisis la taille de la grille :</string>
+    <string name="start_game">Commencer une partie</string>
+    <string name="open_scores">Consulter le classement</string>
+    <string name="player_profile_title">Profil du joueur</string>
+    <string name="save_player_name">Enregistrer le pseudo</string>
+    <string name="player_name_required">Saisis un pseudo pour jouer.</string>
+    <string name="player_name_saved">Pseudo enregistr&#233;.</string>
+    <string name="home_options">Options et r&#232;gles</string>
+    <string name="rules_menu">Regles du puzzle</string>
+    <string name="rules_title">Comment jouer ?</string>
+    <string name="puzzle_rules">Deplace une case numerotee vers l\'espace vide. Range toutes les cases dans l\'ordre, de 1 au dernier nombre. Le chronometre et le nombre de coups sont pris en compte dans le score. Le bouton Indice indique une case a deplacer.</string>
+    <string name="daily_rules">Lis l\'enigme associee a une date et saisis ta reponse. Une bonne reponse est ajoutee a ton historique et au classement. Tu peux choisir une ancienne date pour revoir son defi.</string>
+    <string name="options_reminders">Rappel du defi quotidien</string>
+    <string name="game_title">Puzzle coulissant</string>
+    <string name="moves_label">Coups : %1$d</string>
+    <string name="timer_label">Temps : %1$02d:%2$02d</string>
+    <string name="puzzle_instructions">Fais glisser les cases voisines dans l\'espace vide pour les ranger dans l\'ordre.</string>
+    <string name="get_hint">Obtenir un indice</string>
+    <string name="hint_move_tile">Indice : deplace la case %1$d.</string>
+    <string name="game_finished_title">Partie termin&#233;e !</string>
+    <string name="game_finished_message">Score : %1$d points\nCoups : %2$d\nTemps : %3$d secondes</string>
+    <string name="player_name_hint">Ton nom</string>
+    <string name="save_score">Enregistrer mon score</string>
+    <string name="scores_title">Classement</string>
+    <string name="scores_subtitle">Les meilleurs scores enregistr&#233;s sur cet appareil.</string>
+    <string name="scores_empty">Aucun score pour le moment. Lance une partie !</string>
+    <string name="score_row">%1$d. %2$s — %3$d pts | %4$s | %5$s</string>
+    <string name="score_you">%1$s (toi)</string>
+    <string name="score_details_title">Detail du score</string>
+    <string name="score_details">Joueur : %1$s\nScore : %2$d points\nJeu : %3$s\nNiveau : %4$s\nDate : %5$s</string>
+    <string name="view_score_details">Voir les details</string>
+    <string name="delete_score">Supprimer ce score</string>
+    <string name="default_player_name">Joueur</string>
+    <string name="back_to_home">Retour &#224; l\'accueil</string>
+    <string-array name="difficulties">
+        <item>Facile (3 x 3)</item>
+        <item>Moyen (4 x 4)</item>
+        <item>Difficile (5 x 5)</item>
+    </string-array>
+    <string-array name="game_choices">
+        <item>Puzzle coulissant</item>
+        <item>Defi quotidien</item>
+        <item>Suite logique</item>
+    </string-array>
+    <string-array name="language_choices"><item>Français</item><item>English</item></string-array>
+    <string-array name="score_game_filters">
+        <item>Tous les jeux</item>
+        <item>Puzzle coulissant</item>
+        <item>Defi quotidien</item>
+    </string-array>
+    <string-array name="score_difficulty_filters">
+        <item>Toutes difficultes</item>
+        <item>Facile (3 x 3)</item>
+        <item>Moyen (4 x 4)</item>
+        <item>Difficile (5 x 5)</item>
+    </string-array>
+    <string-array name="score_sort_options">
+        <item>Meilleurs scores</item>
+        <item>Plus recents</item>
+    </string-array>
 </resources>
