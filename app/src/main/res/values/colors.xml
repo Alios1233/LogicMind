@@ -2,4 +2,11 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <color name="surface_background">#F5F7FB</color>
+    <color name="card_surface">#FFFFFFFF</color>
+    <color name="ink">#172033</color>
+    <color name="muted_ink">#68738A</color>
+    <color name="accent">#4C5CEB</color>
+    <color name="accent_dark">#3544C4</color>
+    <color name="outline">#DDE2EE</color>
 </resources>
