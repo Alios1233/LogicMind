@@ -1,10 +1,77 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:background="@color/surface_background"
+    android:fillViewport="true"
     tools:context=".ScoresActivity">
 
-</androidx.constraintlayout.widget.ConstraintLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <Button
+            android:id="@+id/scores_back_button"
+            style="@style/Widget.LogicMind.TextButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/back_to_home" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:text="@string/scores_title"
+            android:textColor="@color/ink"
+            android:textSize="30sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="@string/scores_subtitle"
+            android:textColor="@color/muted_ink"
+            android:textSize="15sp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:background="@drawable/card_background"
+            android:orientation="vertical"
+            android:padding="14dp">
+
+            <Spinner
+                android:id="@+id/score_game_filter"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:entries="@array/score_game_filters" />
+
+            <Spinner
+                android:id="@+id/score_difficulty_filter"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:entries="@array/score_difficulty_filters" />
+
+            <Spinner
+                android:id="@+id/score_sort_order"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:entries="@array/score_sort_options" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/score_list"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:background="@drawable/card_background"
+            android:orientation="vertical"
+            android:padding="20dp" />
+    </LinearLayout>
+</ScrollView>
